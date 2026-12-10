@@ -1,0 +1,119 @@
+{
+    "patients": [
+        {
+            "person_id": "P001",
+            "name": "Emma Carter",
+            "phone": "202-555-0101",
+            "email": "emmacarter12@gmail.com",
+            "dob": "1990-04-16",
+            "medical_record": {
+                "diagnoses": [
+                    "Seasonal Allergies"
+                ],
+                "prescriptions": [
+                    {
+                        "medication_name": "Cetirizine",
+                        "dosage": "10 mg once daily",
+                        "refills": 1
+                    }
+                ]
+            }
+        },
+        {
+            "person_id": "P002",
+            "name": "Daniel Brooks",
+            "phone": "202-555-2321",
+            "email": "dbrooks4@gmail.com",
+            "dob": "1982-09-22",
+            "medical_record": {
+                "diagnoses": [
+                    "Mild Eczema"
+                ],
+                "prescriptions": [
+                    {
+                        "medication_name": "Hydrocortisone 1% cream",
+                        "dosage": "Apply a thin layer twice daily",
+                        "refills": 0
+                    }
+                ]
+            }
+        },
+        {
+            "person_id": "POO3",
+            "name": "Sophia Lee",
+            "phone": "213-234-2312",
+            "email": "sophialee9@gmail.com",
+            "dob": "1998-02-05",
+            "medical_record": {
+                "diagnoses": [],
+                "prescriptions": []
+            }
+        }
+    ],
+    "doctors": [
+        {
+            "person_id": "D001",
+            "name": "Olivia Bennett",
+            "phone": "342-128-3482",
+            "email": "oliviabett4@gmail.com",
+            "specialty": "Family Medicine",
+            "schedule": [
+                "Mon 09:00-12:00",
+                "Wed 13:00-17:00"
+            ],
+            "nurse_ids": [
+                "N001"
+            ]
+        },
+        {
+            "person_id": "D002",
+            "name": "Ethan Rivera",
+            "phone": "283-458-9483",
+            "email": "erivera2@gmail.com",
+            "specialty": "Dermatology",
+            "schedule": [
+                "Tue 09:00-12:00",
+                "Thu 13:00-16:00"
+            ],
+            "nurse_ids": [
+                "N002"
+            ]
+        }
+    ],
+    "nurses": [
+        {
+            "person_id": "N001",
+            "name": "Grace Kim",
+            "phone": "555-321-9485",
+            "email": "gkimmy@gmail.com",
+            "department": "Family Medicine"
+        },
+        {
+            "person_id": "N002",
+            "name": "Noah Patel",
+            "phone": "564-349-5938",
+            "email": "npate3@gmail.com",
+            "department": "Dermatology"
+        }
+    ],
+    "administrators": [],
+    "nurse_administrators": [],
+    "appointments": [
+        {
+            "appointment_id": "A001",
+            "patient_id": "P001",
+            "doctor_id": "D001",
+            "date_time": "2026-11-16 10:00",
+            "status": "Scheduled",
+            "summary": "Follow-up appointment to review the patient's seasonal allergy symptoms and discuss ongoing treatment."
+        },
+        {
+            "appointment_id": "A002",
+            "patient_id": "P002",
+            "doctor_id": "D002",
+            "date_time": "2026-11-12 14:00",
+            "status": "Completed",
+            "summary": "Patient reported dry and itchy skin. The doctor reviewed the patient's symptoms, discussed skin care, and recorded the prescribed medication."
+        }
+    ]
+}
